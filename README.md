@@ -1,4 +1,4 @@
-git add .
+git add 5.cpp 6.cpp
 git commit -m "Update"
 git push
 
